@@ -5,21 +5,21 @@
       "url": "https://open.spotify.com/artist/6DARBhWbfcS9E4yJzcliqQ"
     },
     {
-      "name": "Diljit Dosanjh",
-      "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
-    },
-    {
       "name": "Karan On Piano",
       "url": "https://open.spotify.com/artist/7r8pwIICFYaC8b4sIfeYqz"
+    },
+    {
+      "name": "Diljit Dosanjh",
+      "url": "https://open.spotify.com/artist/2FKWNmZWDBZR4dE5KX4plR"
     }
   ],
-  "listening_minutes": 150,
+  "listening_minutes": 164,
   "top_track": {
     "name": "Ashke",
     "artist": "Karan Aujla, Mxrci",
     "album": "AUJLA SZN 1",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273e2468b20c014353238e13af0",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273eb7fb9d70260e95cb38bf214",
     "url": "https://open.spotify.com/track/5vTJrmnmJMAvFjrUpUWxyy"
   },
-  "updated_at": "2026-11-01T20:07:23.241641+00:00"
+  "updated_at": "2026-11-22T21:29:52.021772+00:00"
 }
